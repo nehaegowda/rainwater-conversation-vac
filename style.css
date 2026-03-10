@@ -1,0 +1,17 @@
+*{
+   font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+body{ 
+    background-color: brown;
+}
+.head{
+    background-color: rgb(7, 11, 0);
+    color: rgb(252, 252, 252);
+    text-align: center;
+    padding: 10px;
+    margin: 5px;
+}
+div{
+    width: 500px;
+    height: 500px;
+}
